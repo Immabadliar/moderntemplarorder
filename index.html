@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Templar Order</title>
+  <link rel="stylesheet" href="renderer/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>New Templar Order</h1>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#" class="tab active" data-target="home">Home</a></li>
+        <li><a href="#" class="tab" data-target="purpose">Our Purpose</a></li>
+        <li><a href="#" class="tab" data-target="mission">Our Mission</a></li>
+        <li><a href="#" class="tab" data-target="signup">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="tab-content active">
+      <h2>Welcome to the New Templar Order</h2>
+      <p>A modern brotherhood devoted to unity, honor, and service in the name of God and Jesus. Explore our goals and join our journey.</p>
+    </section>
+
+    <section id="purpose" class="tab-content">
+      <h2>Our Purpose</h2>
+      <p>We were founded to fight for Christianity.</p>
+    </section>
+
+    <section id="mission" class="tab-content">
+      <h2>Our Mission</h2>
+      <p>God gave us the holy land. It is time to take it back and fight for Christianity and the Gospel.</p>
+    </section>
+
+    <section id="signup" class="tab-content">
+      <h2>Join Us</h2>
+      <form action="https://formspree.io/f/mpwykodk" method="POST">
+        <label>
+          Your email:
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Your message:
+          <textarea name="message" required></textarea>
+        </label>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 New Templar Order</p>
+  </footer>
+
+  <script src="main/index.js"></script>
+</body>
+</html>
